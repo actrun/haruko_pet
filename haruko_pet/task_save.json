@@ -1,0 +1,58 @@
+{
+  "daily_tasks": [
+    {
+      "id": "task_016",
+      "name": "温柔照料",
+      "description": "对晴小姐说'我帮你梳头'，展现你的温柔",
+      "type": "chat",
+      "reward": 12,
+      "condition": {
+        "type": "chat",
+        "keyword": "梳头"
+      }
+    },
+    {
+      "id": "task_013",
+      "name": "真心的赞美",
+      "description": "真诚地赞美晴小姐3次，让她开心",
+      "type": "chat",
+      "reward": 8,
+      "condition": {
+        "type": "praise_count",
+        "count": 3
+      }
+    },
+    {
+      "id": "task_012",
+      "name": "消除疑虑",
+      "description": "当晴小姐疑惑时解释清楚，不让她担心",
+      "type": "chat",
+      "reward": 10,
+      "condition": {
+        "type": "emotion_comfort",
+        "emotion": "confused"
+      }
+    }
+  ],
+  "completed_task_ids": [
+    "task_013"
+  ],
+  "task_progress": {
+    "task_016": {
+      "current": 0,
+      "total": 1,
+      "completed": false
+    },
+    "task_013": {
+      "current": 3,
+      "total": 3,
+      "completed": true
+    },
+    "task_012": {
+      "current": 0,
+      "total": 1,
+      "completed": false
+    }
+  },
+  "today": "2026-05-21"
+}

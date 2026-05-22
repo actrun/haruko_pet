@@ -1,0 +1,380 @@
+{
+  "affection_history": [
+    {
+      "timestamp": "2026-05-18T16:19:28.954706",
+      "date": "2026-05-18",
+      "time": "16:19:28",
+      "old_value": 120,
+      "new_value": 125,
+      "change": 5,
+      "reason": "每日首次互动",
+      "affection": 125
+    },
+    {
+      "timestamp": "2026-05-19T12:22:57.882821",
+      "date": "2026-05-19",
+      "time": "12:22:57",
+      "old_value": 125,
+      "new_value": 130,
+      "change": 5,
+      "reason": "每日首次互动",
+      "affection": 130
+    },
+    {
+      "timestamp": "2026-05-19T21:35:25.329131",
+      "date": "2026-05-19",
+      "time": "21:35:25",
+      "old_value": 130,
+      "new_value": 132,
+      "change": 2,
+      "reason": "摸摸头",
+      "affection": 132
+    },
+    {
+      "timestamp": "2026-05-19T21:35:25.337111",
+      "date": "2026-05-19",
+      "time": "21:35:25",
+      "old_value": 132,
+      "new_value": 137,
+      "change": 5,
+      "reason": "解锁成就:初次见面",
+      "affection": 137
+    },
+    {
+      "timestamp": "2026-05-19T21:35:38.356849",
+      "date": "2026-05-19",
+      "time": "21:35:38",
+      "old_value": 137,
+      "new_value": 139,
+      "change": 2,
+      "reason": "摸摸头",
+      "affection": 139
+    },
+    {
+      "timestamp": "2026-05-19T21:36:51.864542",
+      "date": "2026-05-19",
+      "time": "21:36:51",
+      "old_value": 139,
+      "new_value": 141,
+      "change": 2,
+      "reason": "摸摸头",
+      "affection": 141
+    },
+    {
+      "timestamp": "2026-05-19T22:23:21.963331",
+      "date": "2026-05-19",
+      "time": "22:23:21",
+      "old_value": 141,
+      "new_value": 143,
+      "change": 2,
+      "reason": "摸摸头",
+      "affection": 143
+    },
+    {
+      "timestamp": "2026-05-20T10:23:11.714895",
+      "date": "2026-05-20",
+      "time": "10:23:11",
+      "old_value": 143,
+      "new_value": 148,
+      "change": 5,
+      "reason": "每日首次互动",
+      "affection": 148
+    },
+    {
+      "timestamp": "2026-05-21T10:15:45.483141",
+      "date": "2026-05-21",
+      "time": "10:15:45",
+      "old_value": 148,
+      "new_value": 153,
+      "change": 5,
+      "reason": "每日首次互动",
+      "affection": 153
+    },
+    {
+      "timestamp": "2026-05-21T10:16:55.638918",
+      "date": "2026-05-21",
+      "time": "10:16:55",
+      "old_value": 153,
+      "new_value": 155,
+      "change": 2,
+      "reason": "摸摸头",
+      "affection": 155
+    }
+  ],
+  "daily_affection": {
+    "2026-05-18": {
+      "start": 120,
+      "end": 125,
+      "max": 125,
+      "min": 125,
+      "changes": []
+    },
+    "2026-05-19": {
+      "start": 125,
+      "end": 143,
+      "max": 143,
+      "min": 130,
+      "changes": [
+        {
+          "time": "21:35:25",
+          "change": 2,
+          "value": 132
+        },
+        {
+          "time": "21:35:25",
+          "change": 5,
+          "value": 137
+        },
+        {
+          "time": "21:35:38",
+          "change": 2,
+          "value": 139
+        },
+        {
+          "time": "21:36:51",
+          "change": 2,
+          "value": 141
+        },
+        {
+          "time": "22:23:21",
+          "change": 2,
+          "value": 143
+        }
+      ]
+    },
+    "2026-05-20": {
+      "start": 143,
+      "end": 148,
+      "max": 148,
+      "min": 148,
+      "changes": []
+    },
+    "2026-05-21": {
+      "start": 148,
+      "end": 155,
+      "max": 155,
+      "min": 153,
+      "changes": [
+        {
+          "time": "10:16:55",
+          "change": 2,
+          "value": 155
+        }
+      ]
+    }
+  },
+  "total_interactions": 10,
+  "total_pats": 5,
+  "total_chats": 37,
+  "first_interaction": "2026-05-18T16:19:28.954706",
+  "last_interaction": "2026-05-21T10:16:55.638918",
+  "affection_timeline": [
+    {
+      "timestamp": "2026-05-18T16:19:28.954706",
+      "affection": 125,
+      "change": 5
+    },
+    {
+      "timestamp": "2026-05-19T12:22:57.882821",
+      "affection": 130,
+      "change": 5
+    },
+    {
+      "timestamp": "2026-05-19T21:35:25.329131",
+      "affection": 132,
+      "change": 2
+    },
+    {
+      "timestamp": "2026-05-19T21:35:25.337111",
+      "affection": 137,
+      "change": 5
+    },
+    {
+      "timestamp": "2026-05-19T21:35:38.356849",
+      "affection": 139,
+      "change": 2
+    },
+    {
+      "timestamp": "2026-05-19T21:36:51.864542",
+      "affection": 141,
+      "change": 2
+    },
+    {
+      "timestamp": "2026-05-19T22:23:21.963331",
+      "affection": 143,
+      "change": 2
+    },
+    {
+      "timestamp": "2026-05-20T10:23:11.714895",
+      "affection": 148,
+      "change": 5
+    },
+    {
+      "timestamp": "2026-05-21T10:15:45.483141",
+      "affection": 153,
+      "change": 5
+    },
+    {
+      "timestamp": "2026-05-21T10:16:55.638918",
+      "affection": 155,
+      "change": 2
+    }
+  ],
+  "peak_affection": 155,
+  "peak_affection_date": "2026-05-21",
+  "daily_stats": {
+    "2026-05-18": {
+      "pats": 0,
+      "chats": 3,
+      "affection_gain": 0,
+      "affection_loss": 0
+    },
+    "2026-05-19": {
+      "pats": 4,
+      "chats": 8,
+      "affection_gain": 0,
+      "affection_loss": 0
+    },
+    "2026-05-20": {
+      "pats": 0,
+      "chats": 1,
+      "affection_gain": 0,
+      "affection_loss": 0
+    },
+    "2026-05-21": {
+      "pats": 1,
+      "chats": 25,
+      "affection_gain": 0,
+      "affection_loss": 0
+    }
+  },
+  "total_messages": 52,
+  "user_messages": 26,
+  "haruko_messages": 26,
+  "first_launch": "2026-05-20T10:23:10.512055",
+  "total_play_time": 0,
+  "last_launch_date": "2026-05-21T18:39:50.872226",
+  "consecutive_days": 2,
+  "longest_streak": 0,
+  "achievements_unlocked": [],
+  "first_achievement": null,
+  "first_achievement_date": null,
+  "total_tasks_completed": 0,
+  "total_rewards_earned": 0,
+  "total_praises": 22,
+  "total_pats_received": 0,
+  "total_love_expressions": 1,
+  "daily_journal": {
+    "2026-05-20": {
+      "messages": 3,
+      "pats": 0,
+      "praises": 0,
+      "tasks": 0,
+      "love": 0,
+      "affection_change": 5
+    },
+    "2026-05-21": {
+      "messages": 75,
+      "pats": 2,
+      "praises": 44,
+      "tasks": 0,
+      "love": 1,
+      "affection_change": 7
+    }
+  },
+  "mood_history": [
+    {
+      "date": "2026-05-20T10:23:11.733610",
+      "from": "normal",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-20T12:24:31.594086",
+      "from": "happy",
+      "to": "confused"
+    },
+    {
+      "date": "2026-05-21T10:15:45.496056",
+      "from": "confused",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-21T10:15:49.612152",
+      "from": "happy",
+      "to": "comfortable"
+    },
+    {
+      "date": "2026-05-21T18:22:25.372837",
+      "from": "comfortable",
+      "to": "confused"
+    },
+    {
+      "date": "2026-05-21T18:22:32.956886",
+      "from": "confused",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-21T18:26:17.642770",
+      "from": "happy",
+      "to": "sad"
+    },
+    {
+      "date": "2026-05-21T18:26:21.627856",
+      "from": "sad",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-21T18:27:46.647934",
+      "from": "happy",
+      "to": "confused"
+    },
+    {
+      "date": "2026-05-21T18:27:57.201575",
+      "from": "confused",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-21T18:28:01.860047",
+      "from": "happy",
+      "to": "normal"
+    },
+    {
+      "date": "2026-05-21T18:28:03.178590",
+      "from": "normal",
+      "to": "confused"
+    },
+    {
+      "date": "2026-05-21T18:39:58.271844",
+      "from": "confused",
+      "to": "sad"
+    },
+    {
+      "date": "2026-05-21T18:40:07.752789",
+      "from": "sad",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-21T18:40:17.334929",
+      "from": "happy",
+      "to": "sad"
+    },
+    {
+      "date": "2026-05-21T18:40:18.227051",
+      "from": "sad",
+      "to": "happy"
+    },
+    {
+      "date": "2026-05-21T18:40:18.866473",
+      "from": "happy",
+      "to": "sad"
+    },
+    {
+      "date": "2026-05-21T18:40:21.302891",
+      "from": "sad",
+      "to": "happy"
+    }
+  ],
+  "current_mood": "happy",
+  "mood_streak": 0,
+  "last_mood_change": "2026-05-21T18:40:21.302891"
+}

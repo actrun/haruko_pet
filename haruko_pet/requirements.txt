@@ -1,0 +1,6 @@
+requests>=2.31.0      # API 请求
+Pillow>=9.0.0         # 图像处理
+pystray>=0.19.0       # 系统托盘
+PyQt6>=6.4.0          # GUI 框架
+jieba>=0.42.1         # 中文分词
+llama-cpp-python>=0.2.0 # 本地AI支持

@@ -1,0 +1,37 @@
+{
+  "position": [
+    1064,
+    288
+  ],
+  "size": 200,
+  "opacity": 1.0,
+  "affection": 155,
+  "chat_mode": "offline",
+  "pat_today_count": 1,
+  "pat_total_count": 5,
+  "pat_achievements": {
+    "first_pat": true,
+    "daily_master": false,
+    "pat_lover": false,
+    "pat_addict": false,
+    "pat_legend": false,
+    "perfect_day": false
+  },
+  "last_pat_date": "2026-05-21",
+  "auto_start": false,
+  "start_minimized": false,
+  "close_to_tray": true,
+  "show_notifications": true,
+  "enhanced_dialogue": true,
+  "use_jieba_intent": true,
+  "dialogue_creativity": 0.33,
+  "context_memory": true,
+  "max_context_length": 10,
+  "enable_history": true,
+  "max_history_days": 30,
+  "auto_save_interval": 300,
+  "last_interaction_date": "2026-05-21",
+  "first_interaction_done": true,
+  "local_ai_enabled": false,
+  "local_ai_model_path": ""
+}
